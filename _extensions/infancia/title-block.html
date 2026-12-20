@@ -1,0 +1,13 @@
+<header id="title-block-header" class="quarto-title-block default inf-capcalera">
+<img class="inf-logo" src="sccicles_h2.png" alt="Generalitat de Catalunya. Departament de Drets Socials i Inclusió. Secretaria de Cicles de Vida i Ciutadania">
+<p class="inf-etiqueta">$if(etiqueta)$$etiqueta$$else$INFORME EXECUTIU$endif$</p>
+$if(title)$<h1 class="title">$title$</h1>$endif$
+$if(subtitle)$<p class="subtitle lead">$subtitle$</p>$endif$
+<dl class="inf-fitxa">
+<dt>Per a:</dt> <dd>$if(per-a)$$per-a$$else$Direcció General de Prevenció i Protecció a la Infància i l'Adolescència (DGPPIA)$endif$</dd>
+<dt>Departament:</dt> <dd>$if(departament)$$departament$$else$Departament de Drets Socials i Inclusió$endif$</dd>
+$if(by-author)$<dt>Elaborat per:</dt> <dd>$for(by-author)$$it.name.literal$$sep$, $endfor$</dd>$endif$
+$if(date)$<dt>Data:</dt> <dd>$date$</dd>$endif$
+$if(versio)$<dt>Versió:</dt> <dd>$versio$</dd>$endif$
+</dl>
+</header>

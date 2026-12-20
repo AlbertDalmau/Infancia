@@ -1,0 +1,70 @@
+---
+title: "Informes dels EAIA 2026"
+subtitle: "Exemple de presentació amb dades simulades"
+author: "Albert Dalmau Bueno"
+date: today
+format:
+  infancia-pptx: default
+  infancia-revealjs: default
+---
+
+## Resum executiu
+
+::: {.missatge}
+La idea principal que s'ha d'endur la direcció, en una frase.
+:::
+
+- **Conclusió 1.** Una o dues línies d'explicació.
+- **Conclusió 2.** Una o dues línies d'explicació.
+- **Conclusió 3.** Una o dues línies d'explicació.
+
+# Resultats
+
+## El projecte en xifres
+
+::: {.xifres}
+::: {.xifra}
+1.234
+
+infants i adolescents atesos
+:::
+::: {.xifra}
+37,5 %
+
+amb mesura de protecció
+:::
+::: {.xifra}
+58
+
+dies fins a la valoració
+:::
+:::
+
+## Situació actual i proposta
+
+:::: {.columns}
+::: {.column width="50%"}
+**Situació actual**
+
+- Punt 1
+- Punt 2
+:::
+::: {.column width="50%"}
+**Proposta**
+
+- Punt 1
+- Punt 2
+:::
+::::
+
+## Recomanacions i propers passos
+
+| Núm. | Recomanació  | Prioritat | Termini |
+|------|--------------|-----------|---------|
+| R1   | Descripció 1 | Alta      | T1 2027 |
+| R2   | Descripció 2 | Mitjana   | T2 2027 |
+| R3   | Descripció 3 | Baixa     | T3 2027 |
+
+## Gràcies {.tancament}
+
+Albert Dalmau Bueno · correu@exemple.cat

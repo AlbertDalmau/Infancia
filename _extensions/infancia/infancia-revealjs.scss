@@ -1,0 +1,58 @@
+/*-- scss:defaults --*/
+$vermell: #C00000;
+$gris-fosc: #595959;
+$gris-mig: #BDBDBD;
+$gris-pal: #F4F4F4;
+
+$font-family-sans-serif: Arial, "Liberation Sans", Helvetica, sans-serif;
+$presentation-font-size-root: 30px;
+$presentation-heading-font: $font-family-sans-serif;
+$presentation-heading-color: $vermell;
+$presentation-heading-font-weight: 700;
+$presentation-h2-font-size: 1.45em;
+$body-color: #000000;
+$link-color: $vermell;
+
+/*-- scss:rules --*/
+.reveal .slides { text-align: left; }
+.reveal h2 { text-transform: none; margin-bottom: .8em; }
+
+/* Portada (fons vermell) */
+#title-slide { text-align: left; }
+#title-slide .inf-logo { width: 340px; margin: 0 0 2.2em; display: block; }
+#title-slide .title { color: #FFFFFF; font-size: 2.1em; font-weight: 700; }
+#title-slide .subtitle { color: #FFFFFF; font-size: 1em; margin-top: .3em; }
+#title-slide .inf-peu-portada { color: #FFFFFF; font-size: .55em; margin-top: 2.6em; }
+
+/* Separador (fons negre): # Títol */
+.reveal .inf-separador h1 { color: #FFFFFF; font-size: 1.9em; }
+.reveal .inf-separador .inf-num { color: $vermell; font-size: 2.4em; font-weight: 700; display: block; }
+
+/* Tancament (fons vermell): ## Gràcies {.tancament} */
+.reveal .inf-tancament h2 { color: #FFFFFF; font-size: 2.1em; }
+.reveal .inf-tancament p { color: #FFFFFF; }
+
+/* Vinyetes quadrades */
+.reveal ul { list-style: none; }
+.reveal ul > li { position: relative; padding-left: 1.1em; margin-bottom: .45em; }
+.reveal ul > li::before { content: "■"; color: $vermell; position: absolute; left: 0; font-size: .8em; top: .1em; }
+
+/* Taules */
+.reveal table { font-size: .65em; }
+.reveal table th { background: $vermell; color: #FFFFFF; border-color: $gris-mig; }
+.reveal table tbody tr:nth-child(even) td { background: $gris-pal; }
+.reveal table td, .reveal table th { border: 1px solid $gris-mig; padding: .35em .6em; }
+
+/* Xifres clau i missatge clau */
+.reveal .xifres { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-top: .6em; }
+.reveal .xifra { background: $gris-pal; padding: .8em; text-align: center; }
+.reveal .xifra > p { margin: 0; }
+.reveal .xifra > p:first-child { color: $vermell; font-weight: 700; font-size: 2.3em; line-height: 1.1; }
+.reveal .xifra > p:not(:first-child) { color: $gris-fosc; font-size: .6em; margin-top: .3em; }
+.reveal .missatge { background: $vermell; color: #FFFFFF; padding: .7em 1em; font-weight: 700; margin: .5em 0; }
+.reveal .missatge::before { content: none; }
+.reveal .font { color: $gris-fosc; font-size: .45em; }
+.reveal .slide-number { color: $gris-fosc; font-size: .45em; background: transparent; }
+.reveal.has-dark-background .slide-logo { display: none !important; }
+.reveal.has-dark-background .slide-number, .reveal.has-dark-background .slide-number a { color: #FFFFFF; }
+.reveal .slide-logo { max-height: 42px !important; bottom: 10px !important; left: 14px !important; right: auto !important; }

@@ -1,0 +1,29 @@
+# Repositori PÚBLIC: només estil i plantilles. Mai cap dada.
+
+# Sortides de les proves
+/*.html
+/*.docx
+/*.pptx
+/*.pdf
+/*.typ
+/*_files/
+/sccicles_*.png
+/.quarto/
+_freeze/
+
+# Dades (per si de cas)
+*.dta
+*.csv
+*.xlsx
+*.rds
+*.RData
+*.sav
+
+# Sistema i editors
+.Rhistory
+.Rproj.user/
+__pycache__/
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*

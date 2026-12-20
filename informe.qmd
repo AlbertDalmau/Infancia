@@ -1,0 +1,96 @@
+---
+title: "Informes dels EAIA 2026"
+subtitle: "Exemple de plantilla amb dades simulades"
+author: "Albert Dalmau Bueno"
+date: today
+versio: "0.1 · esborrany"
+# Posa-ho a true mentre redactes; abans de lliurar, treu-ho (les indicacions s'esborren)
+indicacions: false
+control-versions:
+  - versio: "0.1"
+    data: "20/12/2026"
+    autoria: "Albert Dalmau Bueno"
+    canvis: "Primera versió"
+format:
+  infancia-html: default
+  infancia-docx: default
+  infancia-typst: default
+---
+
+# Resum executiu
+
+::: {.indicacio}
+▸ Una pàgina com a màxim. Ha de poder-se llegir sol: què s'ha fet, què s'ha trobat i què es recomana.
+:::
+
+Aquest informe és un exemple de la plantilla. Totes les xifres són **simulades** i no corresponen a cap dada real de la DGPPIA.
+
+::: {.xifres}
+::: {.xifra}
+1.234
+
+infants i adolescents atesos
+:::
+::: {.xifra}
+37,5 %
+
+amb mesura de protecció
+:::
+::: {.xifra}
+58
+
+dies de mitjana fins a la valoració
+:::
+:::
+
+::: {.missatge}
+La idea principal que la direcció s'ha d'endur, en una o dues frases.
+:::
+
+## Principals conclusions
+
+- Primera conclusió de l'exemple.
+- Segona conclusió de l'exemple.
+- Tercera conclusió de l'exemple.
+
+# Context i objectius
+
+## Context
+
+Text de context.
+
+## Objectius de l'encàrrec
+
+- Objectiu 1.
+- Objectiu 2.
+
+# Resultats
+
+## Casos per tipus de mesura
+
+| Tipus de mesura        | Casos | %      |
+|------------------------|------:|-------:|
+| Acolliment en família  |   210 | 45,4 % |
+| Acolliment residencial |   150 | 32,4 % |
+| Mesures en el medi     |   103 | 22,2 % |
+| **Total**              | **463** | **100,0 %** |
+
+: Casos amb mesura de protecció per tipus (dades simulades) {#tbl-mesures}
+
+[Font: dades simulades per a l'exemple.]{.font}
+
+La @tbl-mesures mostra la distribució per tipus de mesura.
+
+# Recomanacions
+
+| Núm. | Recomanació   | Prioritat | Responsable | Termini |
+|------|---------------|-----------|-------------|---------|
+| R1   | Descripció 1  | Alta      | Unitat      | T1 2027 |
+| R2   | Descripció 2  | Mitjana   | Unitat      | T2 2027 |
+| R3   | Descripció 3  | Baixa     | Unitat      | T3 2027 |
+
+# Annexos {.unnumbered}
+
+## Fonts i referències {.unnumbered}
+
+[1] Referència completa.

@@ -1,0 +1,73 @@
+title: Infància · DGPPIA
+author: Albert Dalmau Bueno
+version: 0.1.0
+quarto-required: ">=1.4.0"
+contributes:
+  formats:
+    common:
+      lang: ca
+      date-format: "DD/MM/YYYY"
+      filters:
+        - infancia.lua
+        - path: infancia-post.lua
+          at: post-render
+      fig-dpi: 300
+      fig-cap-location: top
+      tbl-cap-location: top
+      crossref:
+        fig-title: Figura
+        tbl-title: Taula
+
+    # Informe web i dashboard (un sol fitxer, funciona sense internet)
+    html:
+      theme: [default, infancia-html.scss]
+      mainfont: Arial
+      toc: true
+      toc-title: Índex
+      toc-location: left
+      number-sections: true
+      embed-resources: true
+      format-links: false
+      template-partials:
+        - title-block.html
+      format-resources:
+        - assets/logos/sccicles_h2.png
+        - assets/logos/sccicles_blanc_h2.png
+
+    # Informe executiu Word: «Plantilla Informe executiu.docx»
+    docx:
+      reference-doc: referencies/informe-referencia.docx
+      toc: false
+      number-sections: false
+      format-resources:
+        - assets/logos/sccicles_h2.png
+
+    # Presentació PowerPoint: «Plantilla Presentacio.pptx»
+    pptx:
+      reference-doc: referencies/presentacio-referencia.pptx
+      slide-level: 2
+      incremental: false
+
+    # Presentació web
+    revealjs:
+      theme: [default, infancia-revealjs.scss]
+      logo: assets/logos/sccicles_h3.png
+      slide-number: true
+      width: 1280
+      height: 720
+      embed-resources: true
+      title-slide-attributes:
+        data-background-color: "#C00000"
+      template-partials:
+        - title-slide.html
+      format-resources:
+        - assets/logos/sccicles_blanc_h2.png
+
+    # Informe PDF
+    typst:
+      papersize: a4
+      template-partials:
+        - typst-template.typ
+        - typst-show.typ
+      format-resources:
+        - assets/logos/sccicles_h2.png

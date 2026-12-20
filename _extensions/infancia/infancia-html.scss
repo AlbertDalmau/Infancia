@@ -1,0 +1,73 @@
+/*-- scss:defaults --*/
+$vermell: #C00000;
+$negre: #000000;
+$gris-fosc: #595959;
+$gris-mig: #BDBDBD;
+$gris-clar: #E6E6E6;
+$gris-pal: #F4F4F4;
+
+$font-family-sans-serif: Arial, "Liberation Sans", Helvetica, sans-serif;
+$body-color: $negre;
+$primary: $vermell;
+$link-color: $vermell;
+$headings-color: $vermell;
+$toc-active-border: $vermell;
+$table-border-color: $gris-mig;
+
+/*-- scss:rules --*/
+body { font-size: 1rem; line-height: 1.5; }
+
+/* Portada */
+.inf-capcalera { margin-bottom: 2.5rem; }
+.inf-capcalera .inf-logo { width: 300px; max-width: 70%; height: auto; display: block; margin-bottom: 2.5rem; }
+.inf-capcalera .inf-etiqueta { color: $vermell; font-weight: 700; letter-spacing: .12em; font-size: .85rem; margin: 0 0 .4rem; }
+.inf-capcalera h1.title { color: $negre; font-weight: 700; font-size: 2.4rem; margin: 0 0 .6rem; }
+.inf-capcalera .subtitle { color: $gris-fosc; font-size: 1.25rem; padding-bottom: .8rem; border-bottom: 2px solid $vermell; margin-bottom: 1rem; }
+.inf-capcalera .inf-fitxa { font-size: .92rem; margin: 0; }
+.inf-capcalera .inf-fitxa dt { font-weight: 700; display: inline; }
+.inf-capcalera .inf-fitxa dd { display: inline; margin: 0; }
+.inf-capcalera .inf-fitxa dd::after { content: ""; display: block; margin-bottom: .15rem; }
+
+/* Títols */
+h1, h2, .h1, .h2 { font-weight: 700; }
+h1, .h1 { color: $vermell; font-size: 1.75rem; border-bottom: none; margin-top: 2.2rem; }
+h2, .h2 { color: $negre; font-size: 1.3rem; border-bottom: none; margin-top: 1.6rem; }
+h3, .h3 { color: $negre; font-size: 1.1rem; }
+
+/* Taules: capçalera vermella, files alternes */
+table, .table { font-size: .9rem; border: 1px solid $gris-mig; }
+.table > thead > tr > th, table thead th {
+  background: $vermell !important; color: #FFFFFF !important; font-weight: 700;
+  border-color: $gris-mig !important; border-bottom: 1px solid $gris-mig !important;
+}
+.table > tbody > tr:nth-of-type(even) > * { background: $gris-pal; }
+.table > :not(caption) > * > * { border-color: $gris-mig; padding: .4rem .6rem; }
+caption, .table-caption, .quarto-float-caption { color: $negre; font-weight: 700; caption-side: top; }
+
+caption, .table-caption, .quarto-float-caption, figcaption { text-align: left !important; }
+.table th, .table td { text-align: left; }
+.header-section-number { color: inherit; }
+
+/* Xifres clau */
+.xifres { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 4px; margin: 1.2rem 0; }
+.xifra { background: $gris-pal; padding: 1rem; text-align: center; }
+.xifra > p { margin: 0; }
+.xifra > p:first-child { color: $vermell; font-weight: 700; font-size: 2.4rem; line-height: 1.15; }
+.xifra > p:not(:first-child) { color: $gris-fosc; font-size: .85rem; }
+
+/* Missatge clau */
+.missatge { background: $gris-pal; border-left: 6px solid $vermell; padding: .8rem 1rem; margin: 1.2rem 0; }
+.missatge::before { content: attr(data-titol); display: block; color: $vermell; font-weight: 700; margin-bottom: .2rem; }
+.missatge > p:last-child { margin-bottom: 0; }
+
+/* Indicacions (només si indicacions: true) */
+.indicacio { color: $gris-fosc; font-style: italic; font-size: .82rem; }
+
+/* Font de dades */
+.font { color: $gris-fosc; font-size: .8rem; }
+
+/* Llistes amb vinyeta vermella */
+main ul > li::marker { color: $vermell; }
+
+/* Índex lateral */
+#TOC .nav-link.active, #TOC .nav-link:hover { color: $vermell; }
